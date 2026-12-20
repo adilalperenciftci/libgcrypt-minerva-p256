@@ -1,0 +1,21 @@
+Curve: NIST P-256
+Messages: random 32-byte hashes, built as raw S-expressions before timing
+Warm-up signatures: 2000
+Measured operation: gcry_pk_sign
+Message hash length: 32 bytes
+Warm-up signatures before each collection: 2000
+Timer start: cpuid, lfence, rdtscp, lfence
+Timer stop: lfence, rdtscp, lfence, cpuid
+Affinity: core 2
+Scheduling priority: nice -10
+Collection count per version: 500000
+Private key handling: a new key per version; signer writes it once under sealed/ and never reads it back
+HNP grid d: 56, 64, 72, 80, 88, 96, 104, 112, 128, 144, 160, 176
+HNP grid l: 6, 5, 4, 3, 2
+HNP grid BKZ block sizes: 15, 20, 25, 30
+HNP grid condition: d*l >= 320
+HNP order: d ascending, l descending, BKZ block size ascending; stop at first public point match
+HNP initial reduction: LLL delta=0.99
+HNP BKZ reduction: max_loops=1 per setting
+HNP candidate check: a reduced row with embedding marker +/- group order is checked against the saved public point
+Post-recovery nonce audit: 56 raw fastest, 56 block-fastest, and first 5000 collected signatures per version; bound k < floor(n/64)

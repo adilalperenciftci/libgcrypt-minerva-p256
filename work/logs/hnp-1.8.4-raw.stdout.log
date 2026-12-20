@@ -1,0 +1,2 @@
+{"status": "attempt", "utc": "2026-12-20T06:27:16.695963+00:00", "version": "1.8.4", "selection": "raw", "signatures_collected": 500000, "d": 56, "l": 6, "bkz": 15, "selection_s": 4.126, "stage_s": 0.598, "elapsed_s": 4.727, "candidates_checked": 20, "success": false}
+{"status": "attempt", "utc": "2026-12-20T06:27:16.740613+00:00", "version": "1.8.4", "selection": "raw", "signatures_collected": 500000, "d": 56, "l": 6, "bkz": 20, "selection_s": 4.126, "stage_s": 0.043, "elapsed_s": 4.772, "candidates_checked": 1, "success": true}

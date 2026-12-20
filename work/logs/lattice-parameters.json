@@ -1,0 +1,15 @@
+{
+  "curve": "NIST P-256",
+  "order_hex": "ffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551",
+  "order_bits": 256,
+  "signatures_used": 56,
+  "leading_zero_bits_assumed": 6,
+  "nonce_upper_bound_hex": "03fffffffc00000003fffffffffffffffef39beab69c5e7a13cee72b0bf18c95",
+  "recenter_hex": "01fffffffe00000001ffffffffffffffff79cdf55b4e2f3d09e7739585f8c64a",
+  "weight": 128,
+  "embedding": "curve order",
+  "dimension": 58,
+  "lll_delta": 0.99,
+  "bkz_block_size": 20,
+  "selection": "raw"
+}

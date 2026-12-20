@@ -1,0 +1,8 @@
+Minerva: The curse of ECDSA nonces (Systematic analysis of lattice attacks on noisy leakage of bit-length of ECDSA nonces)
+Jan Jancar, Vladimir Sedlacek, Petr Svenda, Marek Sys
+IACR Transactions on Cryptographic Hardware and Embedded Systems, 2020(4), 281-308
+DOI: 10.13154/tches.v2020.i4.281-308
+https://eprint.iacr.org/2020/728
+https://minerva.crocs.fi.muni.cz/
+CVE-2019-13627
+https://nvd.nist.gov/vuln/detail/CVE-2019-13627

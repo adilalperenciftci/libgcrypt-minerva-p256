@@ -1,0 +1,6 @@
+2026-12-20T05:58:03Z
+6.18.58.1-microsoft-standard-WSL2
+model name	: Intel(R) Xeon(R) CPU E5-2690 v4 @ 2.60GHz
+/sys/devices/system/cpu/cpu2/cpufreq/scaling_governor: unavailable
+/sys/devices/system/cpu/cpu2/cpufreq/scaling_cur_freq: unavailable
+pid 3693661's current affinity list: 0-15

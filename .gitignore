@@ -1,0 +1,6 @@
+sealed/
+.venv/
+build/
+__pycache__/
+work/sigs/1.8.4.csv
+work/sigs/1.8.5.csv

@@ -1,0 +1,34 @@
+{
+  "utc": "2026-12-20T06:56:11.655641+00:00",
+  "private_match": true,
+  "public_match": true,
+  "library_version": "1.8.4",
+  "fresh_messages": 1000,
+  "library_checked": 1000,
+  "library_pass": 1000,
+  "key_first_bytes": "07a8",
+  "key_last_bytes": "f66b",
+  "nonce_audit": [
+    {
+      "version": "1.8.4",
+      "nonce_bound_bits": 6,
+      "fastest_raw_count": 56,
+      "fastest_raw_short_count": 56,
+      "fastest_block_count": 56,
+      "fastest_block_short_count": 33,
+      "baseline_count": 5000,
+      "baseline_short_count": 68
+    },
+    {
+      "version": "1.8.5",
+      "nonce_bound_bits": 6,
+      "fastest_raw_count": 56,
+      "fastest_raw_short_count": 0,
+      "fastest_block_count": 56,
+      "fastest_block_short_count": 1,
+      "baseline_count": 5000,
+      "baseline_short_count": 73
+    }
+  ],
+  "fixed_public_match": true
+}

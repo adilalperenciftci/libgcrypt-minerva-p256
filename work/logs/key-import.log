@@ -1,0 +1,17 @@
+gpg: key 528897B826403ADA: 3 signatures not checked due to missing keys
+gpg: key 528897B826403ADA: "Werner Koch (dist signing 2020)" not changed
+gpg: key E98E9B2D19C6C8BD: 2 signatures not checked due to missing keys
+gpg: key E98E9B2D19C6C8BD: "Niibe Yutaka (GnuPG Release Key)" not changed
+gpg: key ECB664CBE1332EEF: "Alexander Kulbartsch (GnuPG Release Key)" not changed
+gpg: key 707E56D3DEF4115C: 1 signature not checked due to a missing key
+gpg: key 707E56D3DEF4115C: "Ingo Klöcker (Release Signing Key 2026)" not changed
+gpg: key 549E695E905BA208: 1 signature not checked due to a missing key
+gpg: key 549E695E905BA208: "GnuPG.com (Release Signing Key 2021)" not changed
+gpg: key 3ADF34EBDBB200A4: "GnuPG.com (Release Signing Key 2026)" not changed
+gpg: key 249B39D24F25E3B6: "Werner Koch (dist sig)" not changed
+gpg: key 2071B08A33BD3F06: "NIIBE Yutaka (GnuPG Release Key) <gniibe@fsij.org>" not changed
+gpg: key 04376F3EE0856959: "David Shaw (GnuPG Release Signing Key)" not changed
+gpg: key 53B620D01CE0C630: "Werner Koch (dist sig) <dd9jn@gnu.org>" not changed
+gpg: key 68B7AB8957548DCD: "Werner Koch (gnupg sig) <dd9jn@gnu.org>" not changed
+gpg: Total number processed: 11
+gpg:              unchanged: 11
